@@ -29,6 +29,9 @@ Export your local path to the installed C SDK, replace `PATH-TO`.
 ```bash
 export PICO_SDK_PATH=PATH-TO/pico-sdk
 ```
+```bash
+export PICO_SDK_PATH=/home/harvey/pico-sdk
+```
 Run Cmake
 ```bash
 cmake ..
